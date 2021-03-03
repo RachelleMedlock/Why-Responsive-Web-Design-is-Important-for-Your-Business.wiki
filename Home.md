@@ -44,4 +44,4 @@ We work with local and global businesses to raise their platform to the highest 
 
 We know that staying ahead of the trend means staying ahead of the competition, we’ll give your businesses a great head start so your business can hit the ground running.
 
-Source: https://rent-a-website(dot)com(dot)au/web-design-blog/why-responsive-web-design-is-important-for-your-business
+Source: https://rent-a-website.com.au/web-design-blog/why-responsive-web-design-is-important-for-your-business
